@@ -84,7 +84,7 @@ Steps 3 to 5 work without a subscription: the appointment search, patient matchi
 <a name="open-points"></a>
 #### Open points for the Connectathon
 
-* Alignment of the extension URLs between this guide and the Moyae guide. The Moyae sandbox accepts `requested-implementation-guide` under the URL of this guide, but reads `select-profile-by-code` only under its own URL. See [Moyae sandbox at the Connectathon](subscriptions.html#moyae-sandbox).
+* Alignment of the extension URLs between this guide and the [Moyae guide](https://fhir.moyae.com/subscriptions.html#connectathon). The Moyae sandbox accepts `requested-implementation-guide` under the URL of this guide, but reads `select-profile-by-code` only under its own URL. See [Moyae sandbox at the Connectathon](subscriptions.html#moyae-sandbox).
 * References within the transaction Bundle when the sending and receiving servers use different resource ids. This draft now proposes `urn:uuid:` values in `Bundle.entry.fullUrl` and a conditional update on the EMR's identifier for every entry. To be confirmed by the receivers at the Connectathon.
 * After a measurement is amended, should the EMR resend all selected measurements, as this draft proposes, or only the amended measurement? And must an amendment trigger a notification on its own, without the Encounter being saved again?
 * What if a requested observation cannot be represented properly in the requested guide? This draft leaves it out. One case is still open: a refraction without a recorded type cannot meet the FHIR4Eyes refraction profile, which requires `method`.

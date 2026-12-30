@@ -204,7 +204,7 @@ Authorization: Bearer <token>
 <a name="moyae-sandbox"></a>
 ### Moyae sandbox at the Connectathon
 
-The Connectathon EMR is the Moyae developer sandbox. The table lists what it does today, including where it still differs from this draft.
+The Connectathon EMR is the Moyae developer sandbox. Its Subscription API is described on the [Subscriptions page of the Moyae guide](https://fhir.moyae.com/subscriptions.html), and its Connectathon profile in the section [The connectathon profile](https://fhir.moyae.com/subscriptions.html#connectathon). The table lists what it does today, including where it still differs from this draft.
 
 | Topic | Sandbox today | What it is for |
 |---|---|---|
@@ -212,7 +212,7 @@ The Connectathon EMR is the Moyae developer sandbox. The table lists what it doe
 | Requested guides | ZEISS Eyecare Concepts `1.2.0` and FHIR4Eyes `0.5.0`. Any other guide, or another version after the version suffix, is refused with `400` and a list of the guides that are available. | Know which guides can be requested |
 | `criteria` | `Encounter?status=finished` only (`completed` is read as `finished`). Other statuses and several statuses are refused with `400`. | The Connectathon scenario |
 | `requested-implementation-guide` | Accepted under the URL of this guide | Use the example Subscriptions as they are |
-| `select-profile-by-code` | Read only under `https://moyae.com/fhir/StructureDefinition/select-profile-by-code`. The URL of this guide is refused with `400`. | Until the two URLs are aligned, send the Moyae URL to the sandbox |
+| `select-profile-by-code` | Read only under `https://moyae.com/fhir/StructureDefinition/select-profile-by-code` ([definition](https://fhir.moyae.com/StructureDefinition-select-profile-by-code.html)). The URL of this guide is refused with `400`. | Until the two URLs are aligned, send the Moyae URL to the sandbox |
 | Unsupported code | The Subscription is accepted and nothing is sent for that code. It is not yet refused with `400`. | Explains a notification without the expected measurement |
 | Refraction types | Subjective, objective (autorefractor, retinoscopy) and no recorded type. A cycloplegic refraction type is not recorded, and over-refractions are not sent. | Know which type codes can return data |
 | Refraction without a recorded type | ZEISS: sent in the general refraction profile. FHIR4Eyes: sent without a profile claim, because that profile requires `method`. | See the [open Connectathon questions](usecases.html#open-points) |
