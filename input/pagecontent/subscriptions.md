@@ -136,6 +136,7 @@ Rules for the Bundle content:
 
 * Every entry is a conditional update: `PUT [type]?identifier=[system]|[value]`. The identifier is the EMR's own id for the resource and is also present in `Resource.identifier`. A repeated delivery overwrites and does not duplicate.
 * Resources carry no `id`. `Bundle.entry.fullUrl` is a `urn:uuid:` value, and references between the resources of the Bundle use these values. The receiving server replaces them with its own ids when it processes the transaction.
+* A reference to a resource that is not part of the Bundle carries no `reference`. It names the resource by type and by the EMR's identifier, for example `{ "type": "Practitioner", "identifier": { "system": "https://emr.example.org/fhir/id", "value": "practitioner-example" } }`, so the receiver can resolve it if it holds that resource.
 
 ```json
 {
