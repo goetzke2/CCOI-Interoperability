@@ -1,0 +1,4 @@
+== Suppressed Messages ==
+
+# Add warnings here only after you have reviewed and accepted them for this IG.
+# See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples.
