@@ -1,0 +1,41 @@
+# ╭─────────────────────────Commonly Used ImplementationGuide Properties───────────────────────────╮
+# │  The properties below are used to create the ImplementationGuide resource. The most commonly   │
+# │  used properties are included. For a list of all supported properties and their functions,     │
+# │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
+# ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+id: ccoi.fhir.eyecare
+canonical: https://www.cc-oi.org/fhir/eyecare
+name: CcoiFhirEyecare
+title: CCOI FHIR Eyecare Implementation Guide
+description: Implementation Guide for CCOI FHIR Eyecare Profiles
+status: draft
+version: 0.1.0
+fhirVersion: 4.0.1
+copyrightYear: 2026+
+releaseLabel: ci-build
+
+dependencies:
+  czm.eyecare.concepts: 1.2.0
+  fhir4eyes.core: 0.5.0
+
+pages:
+  index.md:
+    title: Home
+  usecases.md:
+    title: Use Cases
+  subscriptions.md:
+    title: Subscriptions
+
+menu:
+  Home: index.html
+  Artifacts: artifacts.html
+  Use Cases: usecases.html
+  Subscriptions: subscriptions.html
+
+instanceOptions:
+  # When set to true, slices must be referred to by name and not only by a numeric index in order to be used
+  # in an Instance's assignment rule. All slices appear in the order in which they are specified in FSH rules.
+  # While SUSHI defaults to false for legacy reasons, manualSliceOrdering is recommended for new projects.
+  manualSliceOrdering: true # true | false
+  # Resources inside a notification Bundle carry no id: each entry is a conditional update on an identifier.
+  setId: standalone-only
