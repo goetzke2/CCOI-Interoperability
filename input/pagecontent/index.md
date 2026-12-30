@@ -45,3 +45,9 @@ This guide uses the conformance verbs of the [FHIR specification](https://hl7.or
 ### Intellectual Property
 
 {% include ip-statements.xhtml %}
+
+<a name="join"></a>
+### Join the Connectathon
+
+* **Register** for the HL7 FHIR Connectathon in January 2027 on the [HL7 event registration page](https://hl7.my.site.com/LightningMemberPortal/s/lt-event?id=a1YVM00000iAfqC).
+* **Connect and test before the event.** The Connectathon EMR is the Moyae developer sandbox. Write to [doug@moyae.com](mailto:doug@moyae.com) for a `client_id` and `client_secret`, then follow [Getting connected](subscriptions.html#getting-connected) to create a Subscription and receive your first notification. What the sandbox supports today is listed under [Moyae sandbox at the Connectathon](subscriptions.html#moyae-sandbox).
